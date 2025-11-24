@@ -1,0 +1,49 @@
+*{
+    width: 1024px;
+    margin: auto;
+}
+header{
+    text-align: center;
+    margin: auto;
+}
+img{
+
+    width: 100%;
+}
+nav{
+    text-align: center;
+    background-color: rgb(27, 150, 82);
+    margin: auto;
+    
+}
+main{
+    display: flex;
+    background-color: darkgreen;
+}
+.lw{
+    float: left;
+    width: 40%;
+    background-color: green;
+    padding: 20px;
+    margin: 20px 20px 50px 30px;
+    
+}
+img.lw{
+    width: 200px;
+    /* height: auto; */
+}
+.pr{
+    float: right;
+    width: 40%;
+    background-color: green;
+    padding: 20px;
+    margin: 20px 30px 50px 30px;
+    
+}
+img.pr{
+    width: 200px;
+    height: auto;
+}
+
+
+
